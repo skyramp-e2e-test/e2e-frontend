@@ -21,7 +21,7 @@
 <body>
   <main data-testid="app">
     <h1 data-testid="page-title">Items</h1>
-    <p class="count" data-testid="item-count" id="item-count">Total items: <span data-testid="item-count-value" id="item-count-value">…</span></p>
+    <p class="count" data-testid="item-count" id="item-count">Total: <span data-testid="item-count-value" id="item-count-value">…</span></p>
 
     <form data-testid="add-item-form" id="add-item-form">
       <input data-testid="item-name-input" id="item-name" name="name" placeholder="Item name" required autocomplete="off">
@@ -33,6 +33,7 @@
     <p class="empty" data-testid="empty-state" id="empty-state" hidden>No items yet.</p>
     <ul data-testid="item-list" id="item-list"></ul>
   </main>
+  <script src="format-count.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
