@@ -48,7 +48,7 @@ async function loadCount() {
     const data = await res.json();
     const count = typeof data === 'number' ? data : (data.count ?? data.total);
     if (typeof count !== 'number') throw new Error('Unexpected response');
-    countValue.textContent = String(count);
+    countValue.textContent = formatCount(count);
     countEl.dataset.count = count;
     countEl.dataset.state = 'ok';
   } catch {
