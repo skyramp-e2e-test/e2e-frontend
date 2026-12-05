@@ -1,0 +1,9 @@
+'use strict';
+
+/** Returns "Tile: <label>" for a non-empty label; throws on an empty one. */
+function tileLabel(label) {
+  if (typeof label !== 'string' || label.trim() === '') throw new TypeError('tileLabel: label must be a non-empty string');
+  return `Tile: ${label.trim()}`;
+}
+
+module.exports = { tileLabel };
